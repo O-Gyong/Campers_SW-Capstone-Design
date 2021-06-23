@@ -1,1 +1,1 @@
-# KoreaTourismOrganization-with-KAKAO-contest
+# 한국관광공사 X kakao 관광데이터 활용 공모전
