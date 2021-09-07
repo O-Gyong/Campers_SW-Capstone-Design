@@ -1,4 +1,4 @@
-# Camer's 개발 툴 및 기술
+# Camper's / 개발 툴 및 기술
 
 ### 서버
 - AWS
@@ -10,13 +10,13 @@
 - Postman
 - Spring Boot(java)
 
-### AOS 개발
+### AOS
 - Android Studio(kotlin)
 
-### IOS 개발
+### IOS
 - Swift
 
-### CMS 개발
+### CMS
 - Angular(javascript)
 
 ### DB
