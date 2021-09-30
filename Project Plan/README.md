@@ -3,7 +3,7 @@
 
 ## 개발 툴 및 기술
 
-![image](https://user-images.githubusercontent.com/52282493/132649034-7a0b2773-601a-4811-bbe2-768e434f99a5.png)
+![image](https://user-images.githubusercontent.com/52282493/135385540-aa4c913b-a639-4d66-af14-5b36b657098a.png)
 
 
 ### 서버
