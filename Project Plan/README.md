@@ -1,5 +1,6 @@
 ## WBS(Work Breakwon Structure)
-![image](https://user-images.githubusercontent.com/52282493/132649619-b6411973-929e-468c-9142-c4585007e303.png)
+![image](https://user-images.githubusercontent.com/52282493/138196149-af8bd974-3965-4c42-bc3c-455bec4a6234.png)
+
 
 ## 개발 툴 및 기술
 
